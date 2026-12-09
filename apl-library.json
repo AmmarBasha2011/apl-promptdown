@@ -1,20 +1,20 @@
 {
-  "name": "promptdown",
-  "package": "promptdown",
-  "version": "1.0.0",
-  "title": "مكتبة promptdown — مكتبة promptdown للغة APL للغة APL",
-  "description": "مكتبة promptdown للغة APL. كلمات عربية للغة APL تلف حزمة promptdown.",
-  "entry": "promptdown_funcs.py",
-  "license": "PSF-2.0",
-  "python": ">=3.9",
-  "requires": [
-    "promptdown"
-  ],
-  "libraries": [],
-  "keywords": [
-    "apl",
-    "arabic",
-    "promptdown"
-  ],
-  "homepage": "https://github.com/AmmarBasha2011/apl-promptdown"
+ "name": "promptdown",
+ "package": "promptdown",
+ "version": "1.0.0",
+ "title": "مكتبة promptdown للغة APL",
+ "description": "مكتبة promptdown للغة APL. كلمات عربية للغة APL تلف حزمة promptdown.",
+ "entry": "promptdown_funcs.py",
+ "license": "PSF-2.0",
+ "python": ">=3.9",
+ "requires": [
+  "promptdown"
+ ],
+ "libraries": [],
+ "keywords": [
+  "apl",
+  "arabic",
+  "promptdown"
+ ],
+ "homepage": "https://github.com/AmmarBasha2011/apl-promptdown"
 }
