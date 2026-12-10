@@ -3,7 +3,7 @@
  "package": "promptdown",
  "version": "1.0.0",
  "title": "مكتبة promptdown للغة APL",
- "description": "مكتبة promptdown للغة APL. كلمات عربية للغة APL تلف حزمة promptdown.",
+ "description": "تعريف مطالبات النماذج بصيغة Markdown بأسماء عربية: الأنواع والتحويل.",
  "entry": "promptdown_funcs.py",
  "license": "PSF-2.0",
  "python": ">=3.9",
